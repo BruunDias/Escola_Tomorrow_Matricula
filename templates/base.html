@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %} Escola Tomorrow - Lista de Alunos{% endblock %}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background:#f7f7f7; }
+    .container { max-width:800px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,.06); }
+    table { width:100%; border-collapse:collapse; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid #eee; }
+    th { background:#fafafa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>{% block header %}Tomorrow — Alunos{% endblock %}</h1>
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>
